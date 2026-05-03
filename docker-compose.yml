@@ -1,0 +1,7 @@
+services:
+  contacts-app:
+    build: .
+    ports:
+      - "443:443"
+    environment:
+      - NODE_ENV=production
